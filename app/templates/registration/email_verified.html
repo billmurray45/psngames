@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}Email подтверждён — PSNGames{% endblock %}
+
+{% block content %}
+<section class="auth-page">
+    <div class="auth-page__container">
+        <div class="auth-page__card">
+            <div class="auth-page__icon auth-page__icon--success">
+                <i data-lucide="circle-check-big"></i>
+            </div>
+            <h1 class="auth-page__title">Email подтверждён!</h1>
+            <p class="auth-page__subtitle">
+                Ваш аккаунт успешно активирован.<br>
+                Добро пожаловать в PSNGames!
+            </p>
+
+            <a href="/" class="btn btn--primary btn--full" style="margin-top: 2rem; display: inline-flex;">
+                Перейти на главную
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}

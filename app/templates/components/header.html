@@ -1,0 +1,62 @@
+<header class="header">
+    <div class="container">
+        <div class="header__content">
+            <div class="header__logo">
+                <i data-lucide="gamepad-2" class="logo-icon"></i>
+                <span class="logo-text">PSNGames</span>
+            </div>
+
+            <nav class="header__nav">
+                <a href="/" class="nav-link">Главная</a>
+                <a href="#" class="nav-link">Тарифы</a>
+                <a href="#" class="nav-link">Ускорение игр</a>
+                <a href="#" class="nav-link">Каталог игр</a>
+                <a href="#" class="nav-link">Система</a>
+            </nav>
+
+            <div class="header__actions">
+                <button class="header__icon-btn" id="headerSearchBtn" aria-label="Поиск" title="Поиск">
+                    <i data-lucide="search"></i>
+                </button>
+
+                <button class="header__icon-btn" aria-label="Уведомления" title="Уведомления">
+                    <i data-lucide="bell"></i>
+                    <span class="header__icon-dot"></span>
+                </button>
+
+                <button class="header__icon-btn" aria-label="Корзина" title="Корзина">
+                    <i data-lucide="shopping-cart"></i>
+                    <span class="header__icon-dot"></span>
+                </button>
+
+                <div class="header__divider"></div>
+
+                <div class="lang-switcher">
+                    <button class="lang-btn">
+                        <i data-lucide="globe"></i>
+                        RU
+                    </button>
+                </div>
+
+                {% if user.is_authenticated %}
+                <button class="btn btn--auth" id="profileBtn">
+                    <i data-lucide="user"></i>
+                    <span>{{ user.username }}</span>
+                </button>
+                {% else %}
+                <button class="btn btn--auth" id="authBtn">
+                    <i data-lucide="user"></i>
+                    Войти
+                </button>
+                {% endif %}
+
+                <button class="menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+</header>

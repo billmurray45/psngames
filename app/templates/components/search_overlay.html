@@ -1,0 +1,82 @@
+<div class="search-overlay" id="searchOverlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Поиск">
+    <div class="search-overlay__backdrop" id="searchBackdrop"></div>
+
+    <div class="search-overlay__panel">
+        <!-- Input -->
+        <div class="search-overlay__field">
+            <i data-lucide="search" class="search-overlay__icon"></i>
+            <input
+                class="search-overlay__input"
+                id="searchOverlayInput"
+                type="text"
+                placeholder="Поиск игр, тарифов, статей..."
+                autocomplete="off"
+                spellcheck="false"
+            >
+            <kbd class="search-overlay__esc">Esc</kbd>
+        </div>
+
+        <!-- Divider -->
+        <div class="search-overlay__divider"></div>
+
+        <!-- Suggestions -->
+        <div class="search-overlay__body">
+            <p class="search-overlay__section-label">Популярные запросы</p>
+            <div class="search-overlay__suggestions">
+                <button class="search-overlay__suggestion">
+                    <i data-lucide="trending-up"></i>
+                    <span>The Witcher 3</span>
+                </button>
+                <button class="search-overlay__suggestion">
+                    <i data-lucide="trending-up"></i>
+                    <span>Cyberpunk 2077</span>
+                </button>
+                <button class="search-overlay__suggestion">
+                    <i data-lucide="trending-up"></i>
+                    <span>Ускорение PS5</span>
+                </button>
+                <button class="search-overlay__suggestion">
+                    <i data-lucide="trending-up"></i>
+                    <span>Тарифы</span>
+                </button>
+            </div>
+
+            <div class="search-overlay__divider" style="margin: 1rem 0;"></div>
+
+            <p class="search-overlay__section-label">Быстрые переходы</p>
+            <div class="search-overlay__shortcuts">
+                <a href="#" class="search-overlay__shortcut">
+                    <span class="search-overlay__shortcut-icon"><i data-lucide="gamepad-2"></i></span>
+                    <span class="search-overlay__shortcut-text">
+                        <span class="search-overlay__shortcut-title">Каталог игр</span>
+                        <span class="search-overlay__shortcut-sub">Все доступные игры</span>
+                    </span>
+                    <i data-lucide="arrow-right" class="search-overlay__shortcut-arrow"></i>
+                </a>
+                <a href="#" class="search-overlay__shortcut">
+                    <span class="search-overlay__shortcut-icon"><i data-lucide="zap"></i></span>
+                    <span class="search-overlay__shortcut-text">
+                        <span class="search-overlay__shortcut-title">Ускорение игр</span>
+                        <span class="search-overlay__shortcut-sub">Снизить пинг и лаги</span>
+                    </span>
+                    <i data-lucide="arrow-right" class="search-overlay__shortcut-arrow"></i>
+                </a>
+                <a href="#" class="search-overlay__shortcut">
+                    <span class="search-overlay__shortcut-icon"><i data-lucide="layers"></i></span>
+                    <span class="search-overlay__shortcut-text">
+                        <span class="search-overlay__shortcut-title">Тарифы</span>
+                        <span class="search-overlay__shortcut-sub">Выбрать подписку</span>
+                    </span>
+                    <i data-lucide="arrow-right" class="search-overlay__shortcut-arrow"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Footer hints -->
+        <div class="search-overlay__footer">
+            <span class="search-overlay__hint"><kbd>↑↓</kbd> навигация</span>
+            <span class="search-overlay__hint"><kbd>Enter</kbd> открыть</span>
+            <span class="search-overlay__hint"><kbd>Esc</kbd> закрыть</span>
+        </div>
+    </div>
+</div>

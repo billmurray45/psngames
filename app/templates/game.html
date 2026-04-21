@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EA SPORTS FC 26 — Upgrader</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <!-- Logo -->
+                <div class="header__logo">
+                    <i data-lucide="gamepad-2" class="logo-icon"></i>
+                    <span class="logo-text">PSNGames</span>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="header__nav">
+                    <a href="index.html" class="nav-link">Главная</a>
+                    <a href="#" class="nav-link">Тарифы</a>
+                    <a href="#" class="nav-link">Ускорение игр</a>
+                    <a href="#" class="nav-link">Каталог игр</a>
+                    <a href="#" class="nav-link">Система</a>
+                </nav>
+
+                <!-- Actions -->
+                <div class="header__actions">
+                    <button class="btn btn--primary">
+                        <i data-lucide="download"></i>
+                        Скачать
+                    </button>
+
+                    <!-- Language Switcher -->
+                    <div class="lang-switcher">
+                        <button class="lang-btn">
+                            <i data-lucide="globe"></i>
+                            RU
+                        </button>
+                    </div>
+
+                    <!-- Auth Button -->
+                    <button class="btn btn--auth" id="authBtn">
+                        <i data-lucide="user"></i>
+                        Войти
+                    </button>
+
+                    <!-- Menu Button -->
+                    <button class="menu-btn">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Game Hero Section -->
+        <section class="game-hero">
+            <div class="game-hero__background">
+                <img src="https://rivalx.s3.amazonaws.com/staticImages/games/ea-fc-26/background.webp" alt="EA SPORTS FC 26">
+                <div class="game-hero__gradient"></div>
+            </div>
+        </section>
+
+        <!-- Game Content -->
+        <section class="game-content">
+            <div class="container">
+                <div class="game-layout">
+                    <!-- Game Info Card (Full Width) -->
+                    <div class="game-hero__card game-hero__card--inline">
+                        <div class="game-hero__card-header">
+                            <div class="game-hero__card-title-section">
+                                <h1 class="game-hero__card-title">
+                                    Стандартное издание EA SPORTS FC™ 26 для PS4 и PS5
+                                </h1>
+                                <div class="game-hero__card-subtitle">EA Sports, Спорт</div>
+                                
+                                <div class="game-hero__card-badges">
+                                    <span class="game-badge game-badge--primary">PS5</span>
+                                    <span class="game-badge game-badge--primary">PS4</span>
+                                    <span class="game-badge game-badge--goty">СТАНДАРТНОЕ ИЗДАНИЕ</span>
+                                    <span class="game-badge game-badge--goty">ЭКСКЛЮЗИВНЫЕ БОНУСЫ PS5 PRO</span>
+                                </div>
+                            </div>
+
+                            <div class="game-hero__card-rating">
+                                <span class="rating-value">3.39</span>
+                                <div class="rating-stars">
+                                    <i data-lucide="star"></i>
+                                    <i data-lucide="star"></i>
+                                    <i data-lucide="star"></i>
+                                    <i data-lucide="star-half"></i>
+                                    <i data-lucide="star" class="star--empty"></i>
+                                </div>
+                                <span class="rating-count">оценки: 76 тыс.</span>
+                            </div>
+                        </div>
+
+                        <div class="game-hero__card-body">
+                            <div class="game-hero__card-price">
+                                <div class="price-main">
+                                    <span class="price-label">UAH</span>
+                                    <span class="price-amount">959,60</span>
+                                    <span class="price-old">UAH 2 399,00</span>
+                                </div>
+                                <div class="price-info">
+                                    Скидка до 60%
+                                </div>
+                                <div class="price-note">
+                                    Минимальная цена на протяжении 30 дн.: UAH 1 919,00
+                                </div>
+                            </div>
+
+                            <div class="game-hero__card-actions">
+                                <button class="btn btn--large btn--primary btn--full">
+                                    Добавить в корзину
+                                </button>
+                                <button class="btn btn--large btn--icon-only">
+                                    <i data-lucide="heart"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Main Content -->
+                    <div class="game-main">
+                        <!-- Screenshots Section -->
+                        <div class="game-section">
+                            <div class="game-section__header">
+                                <h2 class="game-section__title">
+                                    <i data-lucide="images"></i>
+                                    Скриншоты и медиа
+                                </h2>
+                            </div>
+
+                            <div class="screenshots-grid">
+                                <div class="screenshot">
+                                    <img src="https://gameguru.ru/media/screenshot/49178/sc_1.jpg" alt="FC 26 Screenshot 1">
+                                </div>
+                                <div class="screenshot">
+                                    <img src="https://gameguru.ru/media/screenshot/49178/sc_9.jpg" alt="FC 26 Screenshot 2">
+                                </div>
+                                <div class="screenshot">
+                                    <img src="https://gameguru.ru/media/screenshot/49178/sc_5.jpg" alt="FC 26 Screenshot 3">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- About Section -->
+                        <div class="game-section">
+                            <h2 class="game-section__title">Об игре</h2>
+
+                            <div class="game-description">
+                                <p>
+                                    Вас ждет история длиной более 100 часов, насыщенная значимыми выборами и важными последствиями.
+                                    В Ведьмаке 3 вам предстоит принимать сложные решения и жить с их последствиями.
+                                    Отправляйтесь в путешествие по огромному открытому миру, изучайте неизведанные локации и сражайтесь с опасными существами.
+                                </p>
+
+                                <p>
+                                    The Witcher 3: Wild Hunt завершает историю охотника на чудовищ Геральта из Ривии.
+                                    Став финальной частью трилогии, начатой ещё в 2007 году, Wild Hunt сочетает в себе лучшие элементы
+                                    предыдущих частей и выводит серию на новый уровень.
+                                </p>
+                            </div>
+
+                            <!-- Editions Grid -->
+                            <div class="editions-grid">
+                                <!-- Ultimate Edition -->
+                                <div class="edition-card edition-card--ultimate">
+                                    <div class="edition-card__poster">
+                                        <img src="https://i.ebayimg.com/images/g/G~IAAeSwCCloy9u5/s-l1600.webp" alt="Ultimate Edition">
+                                    </div>
+                                    
+                                    <div class="edition-card__body">
+                                        <h3 class="edition-card__name">FC 26 - Ultimate Edition</h3>
+                                        
+                                        <ul class="edition-card__features">
+                                            <li><i data-lucide="circle-check"></i> FC 26</li>
+                                            <li><i data-lucide="circle-check"></i> 4600 FC Points</li>
+                                            <li><i data-lucide="circle-check"></i> 7 дней раннего доступа</li>
+                                            <li><i data-lucide="circle-check"></i> Игрок TOTW</li>
+                                            <li class="edition-card__more">+2 предмета</li>
+                                        </ul>
+
+                                        <div class="edition-card__price-section">
+                                            <div class="edition-card__price">
+                                                <span class="price-current">8 999 ₽</span>
+                                                <span class="price-old">10 999 ₽</span>
+                                                <span class="price-discount">-18%</span>
+                                            </div>
+                                            <button class="btn btn--primary btn--full">
+                                                <i data-lucide="shopping-cart"></i>
+                                                Купить
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Toty Edition -->
+                                <div class="edition-card edition-card--toty edition-card--selected">
+                                    <div class="edition-card__selected-badge">Выбрано</div>
+                                    <div class="edition-card__poster">
+                                        <img src="https://korobok.store/upload/iblock/54b/f36jom63mhvncfte75jowwe81iokybm7.jpg" alt="TOTY Edition">
+                                    </div>
+                                    
+                                    <div class="edition-card__body">
+                                        <h3 class="edition-card__name">FC 26 - TOTY Edition</h3>
+                                        
+                                        <ul class="edition-card__features">
+                                            <li><i data-lucide="circle-check"></i> FC 26</li>
+                                            <li><i data-lucide="circle-check"></i> Игрок TOTY в аренду</li>
+                                            <li><i data-lucide="circle-check"></i> Эксклюзивный доступ</li>
+                                            <li><i data-lucide="circle-check"></i> 10 золотых наборов</li>
+                                            <li class="edition-card__more">+2 предмета</li>
+                                        </ul>
+
+                                        <div class="edition-card__price-section">
+                                            <div class="edition-card__price">
+                                                <span class="price-current">6 999 ₽</span>
+                                                <span class="price-old">9 421 ₽</span>
+                                                <span class="price-discount">-26%</span>
+                                            </div>
+                                            <button class="btn btn--primary btn--full">
+                                                <i data-lucide="shopping-cart"></i>
+                                                Купить
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Reviews Section -->
+                        <div class="game-section">
+                            <div class="game-section__header">
+                                <h2 class="game-section__title">
+                                    <i data-lucide="message-circle"></i>
+                                    Отзывы игроков
+                                </h2>
+                                <button class="btn btn--text">Написать отзыв</button>
+                            </div>
+
+                            <div class="reviews-list">
+                                <!-- Review 1 -->
+                                <div class="review-card">
+                                    <div class="review-card__header">
+                                        <div class="review-card__user">
+                                            <img src="https://i.pravatar.cc/80?img=33" alt="Marcus_Vane" class="review-card__avatar">
+                                            <div class="review-card__user-info">
+                                                <p class="review-card__username">Marcus_Vane</p>
+                                                <div class="review-card__rating">
+                                                    <i data-lucide="star"></i>
+                                                    <i data-lucide="star"></i>
+                                                    <i data-lucide="star"></i>
+                                                    <i data-lucide="star"></i>
+                                                    <i data-lucide="star"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <span class="review-card__date">12 окт, 2023</span>
+                                    </div>
+                                    <p class="review-card__text">
+                                        "Абсолютный шедевр. Глубина повествования и эволюция боевой системы по сравнению с игрой 2015 года просто феноменальна. Настоятельно рекомендую."
+                                    </p>
+                                </div>
+
+                                <!-- Review 2 -->
+                                <div class="review-card">
+                                    <div class="review-card__header">
+                                        <div class="review-card__user">
+                                            <img src="https://i.pravatar.cc/80?img=28" alt="Sarah_Gamer" class="review-card__avatar">
+                                            <div class="review-card__user-info">
+                                                <p class="review-card__username">Sarah_Gamer</p>
+                                                <div class="review-card__rating">
+                                                    <i data-lucide="star"></i>
+                                                    <i data-lucide="star"></i>
+                                                    <i data-lucide="star"></i>
+                                                    <i data-lucide="star"></i>
+                                                    <i data-lucide="star-half"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <span class="review-card__date">30 сен, 2023</span>
+                                    </div>
+                                    <p class="review-card__text">
+                                        "Визуально потрясающе на ПК. Отличная оптимизация, а сюжетные повороты бьют очень сильно. Развитие персонажей написано идеально."
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sidebar -->
+                    <aside class="game-sidebar">
+                        <!-- System Requirements -->
+                        <div class="sidebar-card sidebar-card--sticky">
+                            <h3 class="sidebar-card__title">
+                                <i data-lucide="cpu"></i>
+                                Системные требования
+                            </h3>
+
+                            <div class="system-requirements">
+                                <div class="system-req">
+                                    <p class="system-req__label">Минимальные</p>
+                                    <div class="system-req__list">
+                                        <div class="system-req__item">
+                                            <span class="system-req__key">ОС:</span>
+                                            <span class="system-req__value">Windows 10 64-bit</span>
+                                        </div>
+                                        <div class="system-req__item">
+                                            <span class="system-req__key">Процессор:</span>
+                                            <span class="system-req__value">Intel i5-2500K / AMD Ryzen 3 1200</span>
+                                        </div>
+                                        <div class="system-req__item">
+                                            <span class="system-req__key">Память:</span>
+                                            <span class="system-req__value">8 GB RAM</span>
+                                        </div>
+                                        <div class="system-req__item">
+                                            <span class="system-req__key">Видеокарта:</span>
+                                            <span class="system-req__value">NVIDIA GTX 770 / AMD R9 290</span>
+                                        </div>
+                                        <div class="system-req__item">
+                                            <span class="system-req__key">Место:</span>
+                                            <span class="system-req__value">50 GB SSD</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="system-req system-req--recommended">
+                                    <p class="system-req__label">Рекомендуемые</p>
+                                    <div class="system-req__list">
+                                        <div class="system-req__item">
+                                            <span class="system-req__key">ОС:</span>
+                                            <span class="system-req__value">Windows 11 64-bit</span>
+                                        </div>
+                                        <div class="system-req__item">
+                                            <span class="system-req__key">Процессор:</span>
+                                            <span class="system-req__value">Intel i7-8700K / AMD Ryzen 5 3600</span>
+                                        </div>
+                                        <div class="system-req__item">
+                                            <span class="system-req__key">Память:</span>
+                                            <span class="system-req__value">16 GB RAM</span>
+                                        </div>
+                                        <div class="system-req__item">
+                                            <span class="system-req__key">Видеокарта:</span>
+                                            <span class="system-req__value">NVIDIA RTX 2070 / AMD RX 5700 XT</span>
+                                        </div>
+                                        <div class="system-req__item">
+                                            <span class="system-req__key">Место:</span>
+                                            <span class="system-req__value">50 GB NVMe SSD</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button class="btn btn--full">
+                                Проверить совместимость
+                            </button>
+                        </div>
+
+                        <!-- Additional Info -->
+                        <div class="info-badges">
+                            <div class="info-badge">
+                                <div class="info-badge__icon">
+                                    <i data-lucide="circle-check"></i>
+                                </div>
+                                <div class="info-badge__content">
+                                    <p class="info-badge__title">Steam Deck Verified</p>
+                                    <p class="info-badge__subtitle">Оптимизировано для портативной игры</p>
+                                </div>
+                            </div>
+
+                            <div class="info-badge">
+                                <div class="info-badge__icon info-badge__icon--green">
+                                    <i data-lucide="user"></i>
+                                </div>
+                                <div class="info-badge__content">
+                                    <p class="info-badge__title">Одиночная игра</p>
+                                    <p class="info-badge__subtitle">Эпичное приключение</p>
+                                </div>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Similar Games Section -->
+        <section class="similar-games-section">
+            <div class="container">
+                <h2 class="section-title">Рекомендуем для вас</h2>
+
+                <div class="similar-games-grid">
+                    <!-- Game 1 - Elden Ring -->
+                    <a href="#" class="game-card">
+                        <div class="game-card__image">
+                            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/library_600x900.jpg" alt="Elden Ring">
+                        </div>
+                        <div class="game-card__info">
+                            <h3 class="game-card__title">Elden Ring</h3>
+                            <p class="game-card__publisher">FromSoftware</p>
+                        </div>
+                    </a>
+
+                    <!-- Game 2 - Cyberpunk 2077 -->
+                    <a href="#" class="game-card">
+                        <div class="game-card__image">
+                            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/library_600x900.jpg" alt="Cyberpunk 2077">
+                        </div>
+                        <div class="game-card__info">
+                            <h3 class="game-card__title">Cyberpunk 2077</h3>
+                            <p class="game-card__publisher">CD Projekt Red</p>
+                        </div>
+                    </a>
+
+                    <!-- Game 3 - GTA V -->
+                    <a href="#" class="game-card">
+                        <div class="game-card__image">
+                            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/271590/library_600x900.jpg" alt="GTA V">
+                        </div>
+                        <div class="game-card__info">
+                            <h3 class="game-card__title">GTA V</h3>
+                            <p class="game-card__publisher">Rockstar Games</p>
+                        </div>
+                    </a>
+
+                    <!-- Game 4 - DOOM Eternal -->
+                    <a href="#" class="game-card">
+                        <div class="game-card__image">
+                            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/782330/library_600x900.jpg" alt="DOOM Eternal">
+                        </div>
+                        <div class="game-card__info">
+                            <h3 class="game-card__title">DOOM Eternal</h3>
+                            <p class="game-card__publisher">Bethesda</p>
+                        </div>
+                    </a>
+
+                    <!-- Game 5 - Rust -->
+                    <a href="#" class="game-card">
+                        <div class="game-card__image">
+                            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/252490/library_600x900.jpg" alt="Rust">
+                        </div>
+                        <div class="game-card__info">
+                            <h3 class="game-card__title">Rust</h3>
+                            <p class="game-card__publisher">Facepunch Studios</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <!-- Logo -->
+                <div class="footer__logo">
+                    <div class="footer__logo-icon">
+                        <i data-lucide="rocket"></i>
+                    </div>
+                </div>
+
+                <!-- Navigation Columns -->
+                <div class="footer__nav">
+                    <!-- Column 1 - Upgrader -->
+                    <div class="footer__column">
+                        <h3 class="footer__title">Upgrader</h3>
+                        <ul class="footer__list">
+                            <li><a href="#" class="footer__link">Тарифы</a></li>
+                            <li><a href="#" class="footer__link">Ускорение игр</a></li>
+                            <li><a href="#" class="footer__link">Каталог игр</a></li>
+                            <li><a href="#" class="footer__link">Система</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 2 - Поддержка -->
+                    <div class="footer__column">
+                        <h3 class="footer__title">Поддержка</h3>
+                        <ul class="footer__list">
+                            <li><a href="#" class="footer__link">Контакты</a></li>
+                            <li><a href="#" class="footer__link">Инструкция</a></li>
+                            <li><a href="#" class="footer__link">Поддержка</a></li>
+                            <li><a href="#" class="footer__link">Политика в отношении конфиденциальности</a></li>
+                            <li><a href="#" class="footer__link">Обновления</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3 - Следите за нами -->
+                    <div class="footer__column">
+                        <h3 class="footer__title">Следите за нами</h3>
+                        <div class="footer__social">
+                            <a href="#" class="social-link">
+                                <i class="fa-brands fa-discord"></i>
+                            </a>
+                            <a href="#" class="social-link">
+                                <i class="fa-brands fa-telegram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer__bottom">
+                <div class="footer__copyright">
+                    <p>Upgrader ООО «Апгрейдер»</p>
+                    <p>Upgrader is a trademark of Upgrader Corporation. All rights reserved by Upgrader ©</p>
+                </div>
+
+                <div class="footer__settings">
+                    <button class="footer__setting">
+                        <i data-lucide="globe"></i>
+                        <span>Россия</span>
+                    </button>
+                    <button class="footer__setting">
+                        <i data-lucide="languages"></i>
+                        <span>Русский</span>
+                    </button>
+                    <button class="footer__setting">
+                        <i data-lucide="sun-moon"></i>
+                        <span>Переключатель темы</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Auth Modal -->
+    <div class="auth-modal" id="authModal" aria-hidden="true">
+        <div class="auth-modal__overlay" id="authOverlay"></div>
+        <div class="auth-modal__window" role="dialog" aria-modal="true">
+            <button class="auth-modal__close" id="authModalClose" aria-label="Закрыть">
+                <i data-lucide="x"></i>
+            </button>
+
+            <div class="auth-tabs">
+                <button class="auth-tab active" data-tab="login">Вход</button>
+                <button class="auth-tab" data-tab="register">Регистрация</button>
+            </div>
+
+            <div class="auth-form active" id="tab-login">
+                <h2 class="auth-form__title">Добро пожаловать</h2>
+                <p class="auth-form__subtitle">Войдите в свой аккаунт</p>
+
+                <div class="auth-form__fields">
+                    <div class="auth-field">
+                        <label class="auth-field__label" for="login-email">Логин или e-mail</label>
+                        <div class="auth-field__input-wrap">
+                            <i data-lucide="user" class="auth-field__icon"></i>
+                            <input type="text" id="login-email" class="auth-field__input" placeholder="example@mail.com">
+                        </div>
+                    </div>
+
+                    <div class="auth-field">
+                        <label class="auth-field__label" for="login-password">Пароль</label>
+                        <div class="auth-field__input-wrap">
+                            <i data-lucide="lock" class="auth-field__icon"></i>
+                            <input type="password" id="login-password" class="auth-field__input" placeholder="••••••••">
+                            <button class="auth-field__toggle" type="button" aria-label="Показать пароль">
+                                <i data-lucide="eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="auth-form__row">
+                        <label class="auth-checkbox">
+                            <input type="checkbox" class="auth-checkbox__input">
+                            <span class="auth-checkbox__box"></span>
+                            <span class="auth-checkbox__label">Запомнить меня</span>
+                        </label>
+                        <a href="#" class="auth-form__link">Забыли пароль?</a>
+                    </div>
+                </div>
+
+                <button class="btn btn--primary btn--full auth-submit">Войти</button>
+
+                <div class="auth-divider"><span>или</span></div>
+
+                <button class="btn btn--google">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M19.6 10.227c0-.709-.064-1.39-.182-2.045H10v3.868h5.382a4.6 4.6 0 0 1-1.996 3.018v2.51h3.232c1.891-1.742 2.982-4.305 2.982-7.35Z" fill="#4285F4"/>
+                        <path d="M10 20c2.7 0 4.964-.895 6.618-2.423l-3.232-2.509c-.895.6-2.04.955-3.386.955-2.605 0-4.81-1.76-5.595-4.123H1.064v2.59A9.996 9.996 0 0 0 10 20Z" fill="#34A853"/>
+                        <path d="M4.405 11.9A6.01 6.01 0 0 1 4.09 10c0-.663.114-1.308.314-1.9V5.51H1.064A9.997 9.997 0 0 0 0 10c0 1.614.386 3.14 1.064 4.49l3.34-2.59Z" fill="#FBBC05"/>
+                        <path d="M10 3.977c1.468 0 2.786.505 3.822 1.496l2.868-2.868C14.959.99 12.695 0 10 0A9.996 9.996 0 0 0 1.064 5.51l3.34 2.59C5.192 5.736 7.396 3.977 10 3.977Z" fill="#EA4335"/>
+                    </svg>
+                    Войти через Google
+                </button>
+
+                <p class="auth-form__switch">
+                    Нет аккаунта?
+                    <button class="auth-form__switch-btn" data-switch="register">Зарегистрироваться</button>
+                </p>
+            </div>
+
+            <div class="auth-form" id="tab-register">
+                <h2 class="auth-form__title">Создать аккаунт</h2>
+                <p class="auth-form__subtitle">Присоединяйтесь к PSNGames</p>
+
+                <div class="auth-form__fields">
+                    <div class="auth-field">
+                        <label class="auth-field__label" for="reg-name">Имя пользователя</label>
+                        <div class="auth-field__input-wrap">
+                            <i data-lucide="user" class="auth-field__icon"></i>
+                            <input type="text" id="reg-name" class="auth-field__input" placeholder="gamertag">
+                        </div>
+                    </div>
+
+                    <div class="auth-field">
+                        <label class="auth-field__label" for="reg-email">E-mail</label>
+                        <div class="auth-field__input-wrap">
+                            <i data-lucide="mail" class="auth-field__icon"></i>
+                            <input type="email" id="reg-email" class="auth-field__input" placeholder="example@mail.com">
+                        </div>
+                    </div>
+
+                    <div class="auth-field">
+                        <label class="auth-field__label" for="reg-password">Пароль</label>
+                        <div class="auth-field__input-wrap">
+                            <i data-lucide="lock" class="auth-field__icon"></i>
+                            <input type="password" id="reg-password" class="auth-field__input" placeholder="Минимум 8 символов">
+                            <button class="auth-field__toggle" type="button" aria-label="Показать пароль">
+                                <i data-lucide="eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <label class="auth-checkbox">
+                        <input type="checkbox" class="auth-checkbox__input">
+                        <span class="auth-checkbox__box"></span>
+                        <span class="auth-checkbox__label">Я принимаю <a href="#" class="auth-form__link">условия использования</a></span>
+                    </label>
+                </div>
+
+                <button class="btn btn--primary btn--full auth-submit">Создать аккаунт</button>
+
+                <div class="auth-divider"><span>или</span></div>
+
+                <button class="btn btn--google">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M19.6 10.227c0-.709-.064-1.39-.182-2.045H10v3.868h5.382a4.6 4.6 0 0 1-1.996 3.018v2.51h3.232c1.891-1.742 2.982-4.305 2.982-7.35Z" fill="#4285F4"/>
+                        <path d="M10 20c2.7 0 4.964-.895 6.618-2.423l-3.232-2.509c-.895.6-2.04.955-3.386.955-2.605 0-4.81-1.76-5.595-4.123H1.064v2.59A9.996 9.996 0 0 0 10 20Z" fill="#34A853"/>
+                        <path d="M4.405 11.9A6.01 6.01 0 0 1 4.09 10c0-.663.114-1.308.314-1.9V5.51H1.064A9.997 9.997 0 0 0 0 10c0 1.614.386 3.14 1.064 4.49l3.34-2.59Z" fill="#FBBC05"/>
+                        <path d="M10 3.977c1.468 0 2.786.505 3.822 1.496l2.868-2.868C14.959.99 12.695 0 10 0A9.996 9.996 0 0 0 1.064 5.51l3.34 2.59C5.192 5.736 7.396 3.977 10 3.977Z" fill="#EA4335"/>
+                    </svg>
+                    Зарегистрироваться через Google
+                </button>
+
+                <p class="auth-form__switch">
+                    Уже есть аккаунт?
+                    <button class="auth-form__switch-btn" data-switch="login">Войти</button>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<div class="auth-modal" id="profileModal" aria-hidden="true">
+    <div class="auth-modal__overlay" id="profileOverlay"></div>
+    <div class="auth-modal__window" role="dialog" aria-modal="true">
+        <button class="auth-modal__close" id="profileModalClose" aria-label="Закрыть">
+            <i data-lucide="x"></i>
+        </button>
+
+        <div class="profile-modal">
+            <!-- Аватар + имя + статус -->
+            <div class="profile-modal__hero">
+                {% if user.avatar %}
+                    <img src="{{ user.avatar.url }}" alt="avatar" class="profile-modal__avatar">
+                {% else %}
+                    <div class="profile-modal__avatar profile-modal__avatar--placeholder">
+                        {{ user.username|first|upper }}
+                    </div>
+                {% endif %}
+
+                <div class="profile-modal__identity">
+                    <div class="profile-modal__name">
+                        {{ user.username }}
+                        {% if user.is_verified %}
+                            <span class="profile-modal__badge profile-modal__badge--verified">
+                                <i data-lucide="badge-check"></i>
+                                Подтверждён
+                            </span>
+                        {% else %}
+                            <span class="profile-modal__badge profile-modal__badge--unverified">
+                                <i data-lucide="alert-circle"></i>
+                                Не подтверждён
+                            </span>
+                        {% endif %}
+                    </div>
+                    <div class="profile-modal__email">{{ user.email }}</div>
+                </div>
+            </div>
+
+            <div class="profile-modal__divider"></div>
+
+            <!-- Действия -->
+            <nav class="profile-modal__nav">
+                <a href="#" class="profile-modal__nav-item">
+                    <i data-lucide="user"></i>
+                    <span>Профиль</span>
+                    <i data-lucide="chevron-right" class="profile-modal__nav-arrow"></i>
+                </a>
+                <a href="{% url 'users:login_history' %}" class="profile-modal__nav-item">
+                    <i data-lucide="history"></i>
+                    <span>История входов</span>
+                    <i data-lucide="chevron-right" class="profile-modal__nav-arrow"></i>
+                </a>
+            </nav>
+
+            <div class="profile-modal__divider"></div>
+
+            <!-- Выйти -->
+            <form method="post" action="{% url 'users:logout' %}">
+                {% csrf_token %}
+                <button type="submit" class="profile-modal__logout">
+                    <i data-lucide="log-out"></i>
+                    Выйти
+                </button>
+            </form>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}PSNGames — Магазин игр и услуг{% endblock %}
+
+{% block content %}
+    {% include "components/hero_carousel.html" %}
+    {% include "components/coming_soon.html" %}
+    {% include "components/games_catalog.html" %}
+
+    <div class="bg-wrapper">
+        {% include "components/news.html" %}
+        {% include "components/cta_banner.html" %}
+        {% include "components/seo_text.html" %}
+    </div>
+{% endblock %}
